@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SPORIFY | Feel Every Beat</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/sidebar.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/cards.css">
+    <link rel="stylesheet" href="css/player.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-wave-square"></i>
+
+            <h2>SPORIFY</h2>
+
+        </div>
+
+        <nav>
+
+            <a class="active" href="#">
+                <i class="fa-solid fa-house"></i>
+                <span>Home</span>
+            </a>
+
+            <a href="#">
+                <i class="fa-solid fa-compass"></i>
+                <span>Discover</span>
+            </a>
+
+            <a href="#">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <span>Search</span>
+            </a>
+
+            <a href="#">
+                <i class="fa-solid fa-book"></i>
+                <span>Library</span>
+            </a>
+
+            <a href="#">
+                <i class="fa-solid fa-heart"></i>
+                <span>Liked Songs</span>
+            </a>
+
+        </nav>
+
+    </aside>
+
+    <!-- Main -->
+
+    <main class="main">
+
+        <header class="navbar">
+
+            <div class="welcome">
+
+                <h1>Good Evening, Raj 👋</h1>
+
+                <p>Ready to discover your next favourite song?</p>
+
+            </div>
+
+            <div class="nav-right">
+
+                <button class="icon-btn">
+
+                    <i class="fa-solid fa-bell"></i>
+
+                </button>
+
+                <button
+                    id="spotifyLoginBtn"
+                    class="profile"
+                    onclick="loginWithSpotify()">
+
+                    <i class="fa-brands fa-spotify"></i>
+
+                    Login
+
+                </button>
+
+            </div>
+
+        </header>
+
+        <!-- Hero -->
+
+        <section class="hero">
+
+            <div class="hero-text">
+
+                <p class="tag">
+
+                    ✨ SPORIFY ORIGINAL
+
+                </p>
+
+                <h2>Feel Every Beat.</h2>
+
+                <p>
+
+                    Discover millions of songs,
+                    curated playlists,
+                    premium sound and beautiful experiences.
+
+                </p>
+
+                <div class="hero-buttons">
+
+                    <button class="play-now">
+
+                        <i class="fa-solid fa-play"></i>
+
+                        Play Now
+
+                    </button>
+
+                    <button class="browse">
+
+                        Browse Music
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Featured Albums -->
+
+        <section class="music-section">
+
+            <div class="section-header">
+
+                <h2>🔥 Featured Albums</h2>
+
+                <button>See All</button>
+
+            </div>
+
+            <div id="featuredAlbums" class="cards-grid">
+
+            </div>
+
+        </section>
+
+        <!-- Recently Played -->
+
+        <section class="music-section">
+
+            <div class="section-header">
+
+                <h2>🎧 Recently Played</h2>
+
+                <button>See All</button>
+
+            </div>
+
+            <div id="recentSongs" class="cards-grid">
+
+            </div>
+
+        </section>
+
+        <!-- Popular Artists -->
+
+        <section class="music-section">
+
+            <div class="section-header">
+
+                <h2>⭐ Popular Artists</h2>
+
+                <button>See All</button>
+
+            </div>
+
+            <div id="popularArtists" class="artist-grid">
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Player -->
+
+    <footer class="player">
+
+        <div>
+
+            No Song Playing
+
+        </div>
+
+        <div>
+
+            <button>
+
+                <i class="fa-solid fa-backward-step"></i>
+
+            </button>
+
+            <button class="play">
+
+                <i class="fa-solid fa-play"></i>
+
+            </button>
+
+            <button>
+
+                <i class="fa-solid fa-forward-step"></i>
+
+            </button>
+
+        </div>
+
+        <div>
+
+            <i class="fa-solid fa-volume-high"></i>
+
+        </div>
+
+    </footer>
+
+    <!-- JavaScript -->
+
+    <script src="js/config.js"></script>
+    <script src="js/spotify.js"></script>
+
+    <script src="js/script.js"></script>
+    <script src="js/player.js"></script>
+    <script src="js/songs.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/search.js"></script>
+
+</body>
+
+</html>

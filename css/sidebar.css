@@ -1,0 +1,132 @@
+/* ==========================================
+   SPORIFY v0.3
+   Sidebar
+========================================== */
+
+.sidebar{
+
+    width:270px;
+    background:var(--sidebar);
+
+    border-right:1px solid var(--border);
+
+    padding:30px 22px;
+
+    display:flex;
+    flex-direction:column;
+
+}
+
+/* =====================
+   Logo
+===================== */
+
+.logo{
+
+    display:flex;
+    align-items:center;
+
+    gap:14px;
+
+    margin-bottom:50px;
+
+}
+
+.logo i{
+
+    font-size:34px;
+
+    color:var(--primary);
+
+}
+
+.logo h2{
+
+    font-size:30px;
+
+    font-weight:800;
+
+    letter-spacing:1px;
+
+}
+
+/* =====================
+   Navigation
+===================== */
+
+.sidebar nav{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:12px;
+
+}
+
+.sidebar nav a{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+    text-decoration:none;
+
+    color:var(--text2);
+
+    padding:16px 18px;
+
+    border-radius:18px;
+
+    font-size:16px;
+
+    font-weight:500;
+
+    transition:.3s;
+
+}
+
+.sidebar nav a i{
+
+    width:22px;
+
+    font-size:18px;
+
+}
+
+/* =====================
+   Hover
+===================== */
+
+.sidebar nav a:hover{
+
+    background:rgba(255,255,255,.05);
+
+    color:white;
+
+    transform:translateX(6px);
+
+}
+
+/* =====================
+   Active
+===================== */
+
+.sidebar nav .active{
+
+    background:linear-gradient(
+        90deg,
+        rgba(30,215,96,.25),
+        rgba(30,215,96,.08)
+    );
+
+    color:white;
+
+    border:1px solid rgba(30,215,96,.25);
+
+    box-shadow:
+    0 0 25px rgba(30,215,96,.12);
+
+}

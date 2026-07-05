@@ -1,0 +1,106 @@
+/* ==========================================
+   SPORIFY v0.3
+   Animations
+========================================== */
+
+/* Smooth transitions */
+
+*{
+
+    transition:
+    background .3s ease,
+    color .3s ease,
+    transform .3s ease,
+    box-shadow .3s ease,
+    border .3s ease;
+
+}
+
+/* =====================
+   Hero Buttons
+===================== */
+
+.play-now:hover{
+
+    transform:translateY(-4px) scale(1.03);
+
+    box-shadow:
+    0 18px 40px rgba(255,255,255,.25);
+
+}
+
+.browse:hover{
+
+    background:white;
+
+    color:black;
+
+    transform:translateY(-4px);
+
+}
+
+/* =====================
+   Hero Animation
+===================== */
+
+.hero{
+
+    animation:fadeUp .8s ease;
+
+}
+
+/* =====================
+   Logo Animation
+===================== */
+
+.logo i{
+
+    animation:pulse 3s infinite;
+
+}
+
+/* =====================
+   Keyframes
+===================== */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(35px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes pulse{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.08);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
